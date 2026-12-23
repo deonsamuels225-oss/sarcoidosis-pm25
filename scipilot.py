@@ -68,7 +68,7 @@ def fig2():
    plot(a,h.Start,h.Mean,i)
   a.set_xticks([2009,2012,2015,2018,2021]+([2024] if not j else []))
   a.set_xlabel(['Outcome year','First year of outcome block'][j]);a.set_ylabel('PM₂.₅ (µg/m³)')
-  hd(f,.016+off,.615,'CD'[j],'Product agreement')
+  hd(f,.016+off,.615,'CD'[j],'Correlation between products')
   for i,(k,title) in enumerate(zip(['raw','adjusted','adjusted_trend'],['Raw\nexposure','Base-model\nresiduals','Trend-model\nresiduals'])):
    v=r[(r.country==c)&(r['mode']==k)]
    a=ax(f,.079+off+.144*i,.399,.104,.123,None)
@@ -185,10 +185,10 @@ def fig4():
 
 def graphical():
  f=plt.figure(figsize=(15,6),facecolor='white')
- tx(f,.5,.925,'Do PM₂.₅ products capture the same local changes?',29,ink,'center')
- tx(f,.5,.833,'Sarcoidosis in specialist care in Sweden and on death certificates in the US',18,muted,'center')
- tx(f,.23,.71,'Five-year PM₂.₅   ·   CAMS vs ACAG',20,ink,'center')
- tx(f,.725,.71,'US mortality   ·   CAMS / ACAG (95% CI)',20,ink,'center')
+ tx(f,.5,.925,'How closely do PM₂.₅ estimates track local changes?',29,ink,'center')
+ tx(f,.5,.833,'Sarcoidosis in Swedish specialist care records and US death certificates',18,muted,'center')
+ tx(f,.23,.71,'Five-year PM₂.₅ correlation (CAMS vs ACAG)',20,ink,'center')
+ tx(f,.725,.71,'US mortality, CAMS/ACAG ratio of RRs (95% CI)',20,ink,'center')
  a=ax(f,.137,.266,.256,.355,'y')
  a.set_xticks([0,1,2],['Raw','Adjusted','With local\ntrends'])
  a.set_xlim(-.19,2.27);a.set_ylim(0,1.06);a.set_yticks([0,.25,.5,.75,1],['0','0.25','0.50','0.75','1'])
@@ -208,7 +208,7 @@ def graphical():
  for j,v in enumerate(contrast[contrast.country=='USA'].itertuples()):
   point(b,1-j,v.ratio,v.lo,v.hi,2)
   row(b,1-j,1.055,rr(v.ratio,v.lo,v.hi),size=15)
- tx(f,.5,.072,'Local trends reduced exposure variation and widened the US confidence interval.',19,teal,'center')
+ tx(f,.5,.072,'With local trends, less PM₂.₅ variation remained and the US comparison was less precise.',19,teal,'center')
  f.savefig(out/'Graphical_Abstract.png',dpi=600,facecolor='white')
  plt.close(f)
 if __name__=='__main__':
