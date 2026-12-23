@@ -1,0 +1,37 @@
+﻿File or table	Field(s)	Definition and units
+All	country	SWE = Sweden. USA = United States.
+SWE and USA model inputs	id, start	Area identifier and first outcome year. Swedish county-year or US jurisdiction and three-year block.
+SWE and USA model inputs	eligible	Include published cells meeting repeated-area criteria. Never reconstruct suppressed cells.
+SWE and USA model inputs	Y, N	Annual specialist patients and population in Sweden. Deaths mentioning D86 and three-year resident person-years in the US.
+SWE and USA model inputs	age65, female	Proportions aged at least 65 and female calculated using the same period denominator.
+SWE and USA model inputs	T2m__lag1_5, RH_est__lag1_5	Five pre-period calendar years of ERA5 temperature (°C) and estimated relative humidity (%).
+Exposure_Coverage	id, year, coverage	Area, calendar year and share of fixed 2000 population weight included. Minimum 0.99.
+Exposure_Coverage	CAMS, ACAG	Annual surface PM₂.₅ means in µg/m³ using GHS-POP 2000 weights. CAMS EAC4 and ACAG V6.GL.02.04.
+Monitor_Eligibility	site, year, country, type, common	Station ID with coordinates rounded to five decimals, year, country, monitor class and matched availability. Sweden uses background sites.
+Monitor_Eligibility	obs, CAMS, ACAG	Annual observed and nearest native grid concentrations in µg/m³.
+Exposure and PlotPoints	mode	raw = original five-year mean. FE = area and period terms. FEtrend adds local linear trends. adjusted and adjusted_trend add age, sex, temperature and humidity to these two projections.
+PlotPoints	id, start, CAMS, ACAG	One row per area-period and mode. Five-year mean for start−5 through start−1 or unweighted OLS residual, µg/m³.
+Exposure	product, n, r, iqr, retained_vs_raw	Product, number of area-periods, Pearson correlation between products, residual or raw IQR (µg/m³), fraction of original variance. Multiply the fraction by 100 for Table 2.
+Monitors	metric	annual = location-years. demean = deviations in locations observed at least twice. change = consecutive year pairs. five = complete rolling five-year windows.
+Monitors	locations, n, r, bias, RMSE	Distinct locations, observations for that metric, location-weighted correlation, mean product minus observed value and root mean square error. Both error measures in µg/m³.
+EPA_selection	year, standard_rows, complete_rows, required_fields	Year, rows after parameter and type filters, rows also passing completeness, rows also containing method, value and coordinates.
+EPA_selection	sites_before_cert, cert_rows, sites_after_cert, jurisdictions	Distinct sites before the certification rule, qualifying records, deduplicated sites and represented US jurisdictions.
+EPA_certification	certification, rows, sites	Archived certificate category, number of records and distinct sites with that flag before deduplication.
+EPA_windows	first, last, certified_id, certified_id_coord	First and last years inclusive. Five consecutive eligible years under identifier alone or identifier plus coordinates.
+EPA_windows	no_cert_filter_id, no_cert_filter_id_coord	Diagnostic continuity counts after dropping certification only, with the same two location definitions.
+Paired and Paired_Contrasts	RR_CAMS, RR_ACAG, ratio, lo, hi, p, Holm4	Two product-specific RRs where available, CAMS/ACAG ratio per common 1 µg/m³, pointwise 95% interval for ratio, raw and four-test Holm P values.
+Core_RR	trend, product, beta, RR, lo, hi	Area trends indicator, PM₂.₅ product, log rate coefficient and RR with pointwise 95% area-clustered CI per 1 µg/m³.
+Core_RR	iqr, min_delete, max_delete	Residual IQR (µg/m³). Extremes of product-specific RRs across single-area omissions.
+Sensitivity_Log	model, RR, lo, hi	Country, sensitivity code and product embedded in model name. RR and pointwise 95% interval per 1 µg/m³. See Figure 4 and Table S4.
+Sensitivity_Log	Swedish codes S1–S7	Outpatient, inpatient, from 2015, excluding 2020–21, through 2023, US-aligned blocks and age-sex strata.
+Sensitivity_Log	US codes S4, S1R, S1, S2, S3, S7	Original, matched any mention, underlying, five-year blocks, balanced, Black share by series. S5 is an archived duplicate of the original US series and is not plotted.
+US_fips	fips	State or DC FIPS code. Zero-pad to two digits.
+epa_sha256	file, bytes, sha256	Original EPA extract name, length and SHA256 fingerprint.
+Annual_PM25	id, year, coverage, CAMS, ACAG	Annual PM₂.₅ in µg/m³ for all 72 jurisdictions, 2003–2023. Coverage is population share, as in Exposure_Coverage.
+Monitor_Eligibility	site_orig	Original source station ID. Used to confirm location key uniqueness in the residual subset.
+Monitor_QC	original_sites, original_n, sites, n, first, last, years	Location and site-year counts before and after common support screening, period and number of years.
+Monitor_QC	mode, rank, df, draws, seed	site_year = site and calendar-year indicators. site_year_trend adds site slopes. Design rank, residual degrees of freedom, site bootstrap replicates and NumPy seed.
+Monitor_residuals	product, metric, estimate, low, high	CAMS and ACAG vs measured values, or ACAG minus CAMS, weighted Pearson, midrank Spearman or RMSE (µg/m³), point and percentile limits.
+Null_QC	mode, n, rank, events, fitted_total, converged	Country-specification sample, design rank, published panel total, total fitted count, GLM convergence flag.
+Null_weights	weights, n, product, raw_r, r	Equal area-period weights or fitted null counts. Raw and residual Pearson correlations between products use the same weights within row.
+Null_weights	raw_SD, residual_SD, variance_fraction	Weighted SD before and after projection, µg/m³ with total weight denominator. Fraction = squared ratio of SDs, multiplied by 100 in S8.

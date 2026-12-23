@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+plots/
+.venv/
+.env*
+*.parquet
+*.dta
+*.xlsx
+*.docx
+*.zip
+*.pem
+*.key
+02_exposure/
+03_monitor/
+*.log
+*.token

@@ -1,0 +1,5 @@
+country,mode,n,rank,events,fitted_total,converged
+SWE,adjusted,336,40,76140.0,76139.99999999935,True
+SWE,adjusted_trend,336,60,76140.0,76140.00000000041,True
+USA,adjusted,239,57,31485.0,31485.000000000302,True
+USA,adjusted_trend,239,105,31485.0,31484.999999999534,True

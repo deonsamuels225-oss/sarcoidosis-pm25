@@ -1,0 +1,106 @@
+year,certification,rows,sites
+2003,Certification not required,1,1
+2003,Certified,663,612
+2003,Certified - QA issues identified,26,23
+2003,Uncertified (past due),168,158
+2004,Certification not required,1,1
+2004,Certified,661,610
+2004,Certified - QA issues identified,22,21
+2004,Uncertified (past due),241,213
+2005,Certification not required,1,1
+2005,Certified,709,653
+2005,Certified - QA issues identified,9,9
+2005,Uncertified (past due),164,144
+2006,Certification not required,3,3
+2006,Certified,494,449
+2006,Certified - QA issues identified,30,29
+2006,Uncertified (past due),375,325
+2007,Certification not required,4,4
+2007,Certified,140,127
+2007,Uncertified (past due),747,662
+2008,Certification not required,3,3
+2008,Certified,336,308
+2008,Certified - QA issues identified,28,27
+2008,Requested but not yet concurred,4,3
+2008,Uncertified (past due),453,398
+2009,Certification not required,12,11
+2009,Certified,107,94
+2009,Certified - QA issues identified,6,5
+2009,Requested but not yet concurred,5,4
+2009,Uncertified (past due),738,645
+2010,Certification not required,12,12
+2010,Certified,80,69
+2010,Requested but not yet concurred,8,6
+2010,Uncertified (past due),721,618
+2011,Certification not required,5,5
+2011,Certified,62,55
+2011,Certified - QA issues identified,1,1
+2011,Requested but not yet concurred,6,6
+2011,Uncertified (past due),596,514
+2012,Certification not required,1,1
+2012,Certified,502,432
+2012,Certified - QA issues identified,8,8
+2012,Requested but not yet concurred,85,74
+2012,Uncertified (past due),42,35
+2012,Was Certified but data changed,11,10
+2013,Certification not required,2,2
+2013,Certified,429,379
+2013,Certified - QA issues identified,4,4
+2013,Requested but not yet concurred,82,70
+2013,Uncertified (past due),128,107
+2013,Was Certified but data changed,2,2
+2014,Certification not required,4,3
+2014,Certified,495,414
+2014,Certified - QA issues identified,13,11
+2014,Requested but not yet concurred,100,81
+2014,Uncertified (past due),15,11
+2014,Was Certified but data changed,26,25
+2015,Certification not required,2,2
+2015,Certified,644,522
+2015,Certified - QA issues identified,2,2
+2015,Requested but not yet concurred,46,42
+2015,Uncertified (past due),29,25
+2015,Was Certified but data changed,15,15
+2016,Certification not required,2,2
+2016,Certified,621,522
+2016,Certified - QA issues identified,10,10
+2016,Requested but not yet concurred,66,44
+2016,Uncertified (past due),9,9
+2016,Was Certified but data changed,5,5
+2017,Certification not required,2,1
+2017,Certified,601,508
+2017,Certified - QA issues identified,6,5
+2017,Requested but not yet concurred,83,59
+2017,Uncertified (past due),6,6
+2017,Was Certified but data changed,10,9
+2018,Certification not required,5,5
+2018,Certified,572,477
+2018,Certified - QA issues identified,1,1
+2018,Requested but not yet concurred,66,47
+2018,Uncertified (past due),6,6
+2018,Was Certified but data changed,4,4
+2019,Certification not required,2,2
+2019,Certified,571,462
+2019,Certified - QA issues identified,9,8
+2019,Requested but not yet concurred,12,7
+2019,Uncertified (past due),1,1
+2019,Was Certified but data changed,10,10
+2020,Certification not required,5,5
+2020,Certified,396,326
+2020,Certified - QA issues identified,21,17
+2020,Requested but not yet concurred,37,31
+2020,Was Certified but data changed,6,6
+2021,Certification not required,7,6
+2021,Certified,450,376
+2021,Requested but not yet concurred,15,11
+2021,Was Certified but data changed,3,3
+2022,Certification not required,6,5
+2022,Certified,448,371
+2022,Certified - QA issues identified,4,3
+2022,Requested but not yet concurred,38,34
+2022,Was Certified but data changed,4,4
+2023,Certification not required,5,5
+2023,Certified,650,505
+2023,Certified - QA issues identified,28,26
+2023,Requested but not yet concurred,58,45
+2023,Was Certified but data changed,8,7

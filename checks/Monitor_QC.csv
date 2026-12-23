@@ -1,0 +1,5 @@
+country,mode,original_sites,original_n,sites,n,first,last,years,rank,df,draws,seed
+USA,site_year,1366,8271,980,7727,2003,2023,21,1000,6727,2000,421507
+USA,site_year_trend,1366,8271,980,7727,2003,2023,21,1979,5748,2000,421507
+SWE,site_year,26,152,18,137,2007,2023,17,34,103,2000,421508
+SWE,site_year_trend,26,152,18,137,2007,2023,17,51,86,2000,421508
